@@ -88,7 +88,7 @@ export class App {
     this.pdfPreviewUrl = this.sanitizer.bypassSecurityTrustResourceUrl(
       URL.createObjectURL(blob)
     );
-    // pdf.save('stickers.pdf');
+    pdf.save('stickers.pdf');
   }
 }
 
